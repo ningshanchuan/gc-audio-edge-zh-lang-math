@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:yuwen/yw-phenology-explanation", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "03a4ac06 0aaf42ed 0ac57a72 1e2df53f 27d56748 2807d8a7 2ad56c01 2f1d1f9e 30b01289 30d09bb6 37b78669 3beed56a 4261057c 483ae486 78a1f1db 89b50730 8b3a6a7f 904c6c52 933f7cac 96dc63ab a08b6ca7 a555aff7 a56b6303 a698a793 aaee3714 b11d0f77 b4399d0b bb49d60b bd782a40 c5d98850 c90aa907 c9470d7b d36ba3fa d5ba517a dd3a779a df656a4d f421dfca"});

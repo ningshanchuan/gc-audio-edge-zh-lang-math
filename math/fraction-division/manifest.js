@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/fraction-division", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "0786b9f7 1998a5a6 23cb1d61 28768164 330d0271 4d2c81f2 4f0cf8eb 55700c1d 5cac0231 62d1f36e 6a835598 6f83c677 75d6014b 7d0171cd 7e0fdc65 9000f1c6 946890eb 9699c660 96d8d69b 980c8c7a ad9af73b b3378847 b36afe41 c34d94c9 c9676172 cbf3af98 d86a944c da309a27 e1036bbf e161ac2b e52ed907 efcbb589 f643cda4"});

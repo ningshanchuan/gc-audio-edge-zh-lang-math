@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/rearrange-measurement-formulas", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "0aaf42ed 0ac57a72 19738b48 1e2df53f 30b01289 30d09bb6 37b78669 3beed56a 4261057c 483ae486 57d2fd8a 89b50730 933f7cac a08b6ca7 a555aff7 aaee3714 b11d0f77 b4399d0b b62581ac bb49d60b c549aa84 c5d98850 c9470d7b d5ba517a d74fc88a dccf6de3 df656a4d"});

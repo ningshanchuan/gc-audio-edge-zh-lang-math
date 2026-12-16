@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/compare-growth-models", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "1ff0d978 25bf0445 26bf05d8 33bcdbb8 41f05517 59ad6552 6fd5d8a0 70d5da33 77d5e538 78d5e6cb 79d5e85e 7ad5e9f1 7bd5eb84 7cd5ed17 7dd5eeaa 7ed5f03d 81ee755f a2c207a3 a3a632b9 a3c20936 a5c20c5c a6b78093 a8c44fac abc45465 adb78b98 aeb78d2b afb78ebe b0c69adb b2c8dc98 b3b7950a b3c69f94 b3c8de2b b4b7969d b5c8e151 bc93c2d5 bcabeb68 dca4f359 e5b247ae e642db56 f557f583 f901c659 fe97e8c2 feec6bbd"});
