@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:yuwen/yw-argumentative", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": ""});
+LabAudioManifest({"lesson": "edge:yuwen/yw-argumentative", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "039c0ad3 03b894a9 07ede463 108ee588 10ed4b88 15f777fc 17ff1585 20a15355 32aa0fc1 3ba87de1 419c1db6 6114c6c4 79a9ae5f 7d62f931 82653cad 8b80638e 8d9c2b4e 99d7ee26 9c1560cf a1945699 ac060914 af160452 b0972fb0 b0a46ea0 b2a204d9 b3b3e3c3 b4b2cc37 b67e4d7f bedf0c6d bffc778a c27a790d c45be66d e69c947a f6c5b4dc"});

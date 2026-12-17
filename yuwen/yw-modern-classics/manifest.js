@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:yuwen/yw-modern-classics", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": ""});
+LabAudioManifest({"lesson": "edge:yuwen/yw-modern-classics", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "00bdd3f3 0bfc21dc 0d485348 1d5338a6 24464193 278df973 2d6d166d 2da7197b 3616fdc0 36335ebf 3b20eb26 40b4c1d8 62591372 787112e4 7999a82d 954d568a 9c46576a 9d13c88b a481a4e9 a4940f90 abef3ec7 aecea343 b0fbfcef c27effaa d4119064 d74d3bfb d9a3b745 da04f866 db34adf0 e598344d e937696c"});

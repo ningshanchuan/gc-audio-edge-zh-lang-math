@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:yuwen/yw-poems-8", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": ""});
+LabAudioManifest({"lesson": "edge:yuwen/yw-poems-8", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "0470070c 15e3f088 17587307 21393c49 2b51f4a5 2c51bb62 304b0b10 3054d45e 31696c46 34a7a611 37cee18e 38ddcf1e 40c87853 45c252ba 4cdb3708 4e04497f 51d38798 594767e6 5ef6f3e9 61a83b0c 76383971 7723e9d4 78231903 82f5da5c 860ad8dc 9313ba63 984e0cf4 a19d962b a7bbf3d4 b80e078b b8c6b6ba c31df60b ca037ae6 cf6bad40 d561fb6a da82d373 e0ac6945 e38935d5 e6368b39 e77af335 eb9761f6 f23081cb fbb62e6f fd9667de"});
