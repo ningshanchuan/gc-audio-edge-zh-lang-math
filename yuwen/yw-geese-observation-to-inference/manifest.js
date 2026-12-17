@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:yuwen/yw-geese-observation-to-inference", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "03a4ac06 20b23491 2807d8a7 3beed56a 533d0045 a08b6ca7 a56b6303 aaee3714 f421dfca fa3225d8"});
+LabAudioManifest({"lesson": "edge:yuwen/yw-geese-observation-to-inference", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "03a4ac06 20b23491 2807d8a7 3beed56a 533d0045 a08b6ca7 a56b6303 a58b9624 aaee3714 f421dfca fa3225d8"});
