@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:math/fourier", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "1ddd4e38 32b807c1 5efff871 6142befc 778fe60b 8b2afb37 a92697d1 cd55a48d d9b22bfa e7f9e818 f527ce1d f557f583"});
+LabAudioManifest({"lesson": "edge:math/fourier", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "080a9625 1105dac3 132fbb57 15678863 15ad357a 1ddd4e38 247b4ac3 29fe5527 3104010b 32b807c1 4cfc0c72 4e082d0a 5efff871 6142befc 6404075b 69152f18 697efec7 778fe60b 79bf6033 8732f11d 8b2afb37 8eccc72e a48149cb a92697d1 aa206c8c b7e43bc8 ba2f4241 c39baea4 c934e9b0 cd55a48d d5848be6 d9b22bfa db06fc93 dcf63987 e7f9e818 f527ce1d f557f583"});
